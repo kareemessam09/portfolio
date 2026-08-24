@@ -83,7 +83,7 @@ const ARCH = [
 
 /* Eased count-up for metric numbers */
 function useCountUp(target, start, duration = 1300) {
-  const [val, setVal] = useState(0);
+  const [val, setVal] = useState(() => (typeof window === "undefined" ? target : 0));
   useEffect(() => {
     if (!start) return;
     let raf;

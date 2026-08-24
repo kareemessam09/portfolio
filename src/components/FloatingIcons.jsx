@@ -149,12 +149,6 @@ export default function FloatingIcons() {
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
 
-    const getColor = () => {
-      return theme === "light"
-        ? "rgba(2, 132, 199, VAR)"
-        : "rgba(56, 189, 248, VAR)";
-    };
-
     const resize = () => {
       const dpr = window.devicePixelRatio || 1;
       canvas.width = window.innerWidth * dpr;

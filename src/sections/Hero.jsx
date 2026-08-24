@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, Briefcase, FileText, Layers, Mail, Users } from "lucide-react";
+import { ArrowDown, Briefcase, FileText, Layers, Mail } from "lucide-react";
 import { FiGithub as Github, FiLinkedin as Linkedin } from "react-icons/fi";
 import { IoLogoGooglePlaystore } from "react-icons/io5";
 import { personalInfo } from "../data";
@@ -19,9 +19,9 @@ const HERO_STATS = [
 
 /* Typing effect for role cycling */
 function useTypingCycle(words, typingSpeed = 90, pauseMs = 2200) {
-  const [display, setDisplay] = useState("");
+  const [display, setDisplay] = useState(words[0] || "");
   const [wordIdx, setWordIdx] = useState(0);
-  const [charIdx, setCharIdx] = useState(0);
+  const [charIdx, setCharIdx] = useState(words[0]?.length || 0);
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
@@ -40,8 +40,10 @@ function useTypingCycle(words, typingSpeed = 90, pauseMs = 2200) {
         setDisplay(word.slice(0, charIdx - 1));
       }, typingSpeed / 2);
     } else {
-      setDeleting(false);
-      setWordIdx((w) => (w + 1) % words.length);
+      timeout = setTimeout(() => {
+        setDeleting(false);
+        setWordIdx((w) => (w + 1) % words.length);
+      }, typingSpeed);
     }
     return () => clearTimeout(timeout);
   }, [charIdx, deleting, wordIdx, words, typingSpeed, pauseMs]);

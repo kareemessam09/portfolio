@@ -1,0 +1,193 @@
+# Kareem Essam — Comprehensive Profile & Technical Portfolio
+
+This document contains the complete technical portfolio, experience history, project architectures, case studies, and engineering background of Kareem Essam.
+
+---
+
+## 1. Personal & Contact Information
+- **Full Name**: Kareem Essam
+- **Headline**: Software Engineer
+- **Specializations**: Mobile Development (Native Android, Flutter, Kotlin Multiplatform), Backend Systems (Spring Boot, Node.js), Distributed Architectures
+- **Location**: Cairo, Egypt
+- **Email**: kareemessam.me@gmail.com
+- **Phone**: +20 1554158037
+- **Portfolio Website**: https://kareemessam.dev
+- **GitHub**: https://github.com/kareemessam09
+- **LinkedIn**: https://linkedin.com/in/kareemessam09
+- **Resume (PDF)**: https://kareemessam.dev/KareemEssamCv.pdf
+
+---
+
+## 2. Professional Bio & Philosophy
+Kareem Essam is a Software Engineer who takes products from concept to production. With deep expertise in Native Android (Jetpack Compose, Kotlin Coroutines/Flow, Clean Architecture) and cross-platform ecosystems (Flutter, Kotlin Multiplatform), coupled with solid backend experience in Java Spring Boot and Node.js REST APIs, Kareem builds robust, high-performance applications designed to ship.
+
+He has engineered and deployed production software serving real users on the Google Play Store (e.g., Besor3a), built cross-platform applications with shared KMP business logic, and contributed to production Android apps at Pixalab AI.
+
+---
+
+## 3. Detailed Skills & Technologies
+
+### Programming Languages
+- **Kotlin**: Expert level. Coroutines, Flow, Kotlin Multiplatform (KMP), Compose Multiplatform, DSLs.
+- **Java**: Advanced level. Object-oriented design, Java 17+, Spring Framework, concurrency.
+- **Dart**: Advanced level. Flutter framework, reactive state, custom painters, platform channels.
+- **Python**: Intermediate level. Scripting, NLP modeling, ONNX export, BERT tokenization.
+- **SQL / Relational Data**: PostgreSQL, SQLite, Room DB, schema migration, relational modeling.
+- **JavaScript / TypeScript**: Node.js backends, Express, asynchronous IO.
+
+### Mobile & Frontend Frameworks
+- **Android SDK & Jetpack**: Jetpack Compose, Navigation Component, ViewModel, LiveData/StateFlow, Room Database, WorkManager, DataStore, Accessibility Service, Geofencing API.
+- **Architecture**: MVVM, MVI, Clean Architecture, Repository Pattern, Dependency Injection (Dagger-Hilt).
+- **Cross-Platform**: Flutter, Kotlin Multiplatform (KMP), Compose Multiplatform.
+- **Networking**: Retrofit, OkHttp, Ktor, REST APIs, JSON serialization, WebSockets.
+
+### Backend & Cloud Infrastructure
+- **Frameworks**: Java Spring Boot (Spring Security, Spring Data JPA), Node.js, Express.
+- **Databases**: PostgreSQL, Firebase Firestore, Firebase Realtime Database, SQLite.
+- **Cloud & DevOps**: Docker, GitHub Actions CI/CD, Google Play Console deployment, Firebase Auth & Cloud Messaging.
+
+### AI & Machine Learning Interop
+- **ONNX Runtime**: Embedded machine learning models on Android & JVM.
+- **BERT / NLP**: Fine-tuned BERT embeddings and tokenizers for multilingual text extraction.
+- **LLM Integrations**: OpenAI API, prompt engineering, structured JSON outputs.
+
+### Tools & Testing
+- Android Studio, IntelliJ IDEA, VS Code, Git, GitHub, Gradle, Maven, Postman.
+- **Testing**: JUnit 4/5, MockK, Mockito, Espresso, Compose UI Testing, Postman API testing.
+
+---
+
+## 4. Work Experience
+
+### Android Intern — Pixalab AI
+- **Period**: July 2026 – Present
+- **Location**: Remote
+- **Key Contributions**:
+  - Contributed Android UI features in Jetpack Compose, translating complex Figma designs into responsive, production-ready screens across the app's main user flows.
+  - Implemented MVVM business logic integrated with REST APIs via Retrofit and reactive state management using Kotlin Flow and Coroutines.
+  - Collaborated in an Agile/Scrum team utilizing Git workflows, automated code reviews, and unit testing.
+
+### Mobile Developer — Freelance
+- **Period**: January 2025 – Present
+- **Location**: Remote
+- **Key Contributions**:
+  - Engineered Besor3a Ecosystem (Flutter, Node.js, Firebase) and published it on Google Play Store.
+  - Built a multi-role e-commerce and logistics platform for Al-Salhia Al-Jadida featuring specialized role workflows for Customers, Sellers, Drivers, and Administrators.
+  - Managed full production deployment on Google Play, guaranteeing compliance with security, user data privacy, and store performance guidelines.
+
+---
+
+## 5. Featured Case Study: Besor3a Ecosystem
+
+- **Product**: Besor3a (Multi-role Delivery & E-Commerce Platform)
+- **Status**: Live on Google Play Store
+- **Play Store Link**: https://play.google.com/store/apps/details?id=com.kareem09.besor3a
+- **Target Market**: Al-Salhia Al-Jadida, Egypt
+- **Stack**: Flutter (Android), Node.js (REST API), Firebase Firestore & Realtime DB, Google Play Console
+
+### Overview & Architecture
+Besor3a was engineered to consolidate the complete commerce cycle of a regional city into a single, unified client application supporting 4 distinct user roles:
+
+1. **Customer Experience**:
+   - Storefront browsing with live category filtering and menu customization (add-ons, custom portions).
+   - Seamless Google Sign-In and phone authentication.
+   - Real-time order state machine: Placed -> Accepted -> Preparing -> Out for Delivery -> Delivered.
+   - Past order tracking, itemized receipts, and saved delivery addresses.
+
+2. **Merchant / Seller Portal**:
+   - In-app merchant onboarding with store verification.
+   - Live incoming order queue with audio/push notification alerts.
+   - Store inventory and item availability toggles.
+
+3. **Driver Dispatch System**:
+   - One-touch driver onboarding and vehicle verification.
+   - Quota-based and proximity-based job dispatch.
+   - Route instructions with integrated pickup, drop-off, and automated delivery payout calculation.
+
+4. **Admin Control Console**:
+   - In-app operations dashboard with daily, weekly, and monthly revenue metrics.
+   - User demographics and order volume telemetry.
+   - Merchant approval workflows and driver account management.
+
+---
+
+## 6. Complete Project Portfolio
+
+### 1. Besor3a
+- **Category**: Full-Stack / Mobile
+- **Year**: 2025
+- **Stack**: Flutter, Node.js, Firebase, Google Play
+- **Description**: Production multi-role e-commerce and delivery platform with real-time logistics.
+- **Link**: https://play.google.com/store/apps/details?id=com.kareem09.besor3a
+
+### 2. GitMatch
+- **Category**: Full-Stack / Cross-Platform
+- **Year**: 2026
+- **Stack**: Kotlin Multiplatform (KMP), Java Spring Boot, PostgreSQL, Docker, Compose Multiplatform
+- **Description**: Developer networking platform with a Tinder-style swipe interface. KMP shared business logic across Android & iOS, backed by a Java Spring Boot REST API with JWT authentication and PostgreSQL storage.
+- **Repository**: https://github.com/kareemessam09/GitMatch
+
+### 3. GeoQuest
+- **Category**: Native Mobile
+- **Year**: 2026
+- **Stack**: Kotlin, Jetpack Compose, Hilt, OSMdroid, Android Geofencing API
+- **Description**: Interactive location-based treasure hunt app using Geofencing for proximity detection and real-time interactive maps, built on Clean Architecture and Hilt DI.
+- **Repository**: https://github.com/kareemessam09/GeoQuest
+
+### 4. Financial NER Library (BankMessagesTokenizer)
+- **Category**: AI / Machine Learning
+- **Year**: 2025
+- **Stack**: Kotlin, ONNX Runtime, BERT, NLP
+- **Description**: Named Entity Recognition library achieving 90.5% extraction accuracy on banking SMS messages in English and Arabic. Utilizes a hybrid BERT transformer + regex rule pipeline running offline on-device via ONNX Runtime.
+- **Repository**: https://github.com/kareemessam09/BankMessagesTokenizer
+
+### 5. Gymify
+- **Category**: Native Mobile
+- **Year**: 2025
+- **Stack**: Kotlin, Jetpack Compose, Room DB, MVVM, OpenAI API
+- **Description**: Modern fitness application delivering custom workout routines with AI recommendations, reactive Kotlin Flow state, and offline-first Room caching.
+- **Repository**: https://github.com/kareemessam09/Gymify
+
+### 6. Conan
+- **Category**: Native Mobile
+- **Year**: 2025
+- **Stack**: Kotlin, Jetpack Compose, WorkManager, DataStore, Accessibility Service
+- **Description**: Digital wellness and productivity tool achieving 96% detection accuracy for screen content monitoring using Android's Accessibility framework.
+- **Repository**: https://github.com/kareemessam09/Conan
+
+---
+
+## 7. Education & Academic Background
+
+- **Suez Canal University** (Ismailia, Egypt)
+  - Degree: Bachelor of Computer Science
+  - Period: 2022 – Expected 2026
+  - GPA: 3.3 / 4.0
+- **Ismailia STEM School** (Ismailia, Egypt)
+  - High-level STEM Secondary Education
+  - Period: 2019 – 2022
+  - GPA: 3.8 / 4.0
+
+---
+
+## 8. Technical Articles & Publications
+
+1. **From XML to Pixels: The UI Rendering Pipeline (Part 3)**
+   - *Date*: Feb 2026
+   - *URL*: https://medium.com/@kareemessam.me/from-xml-to-pixels-the-ui-rendering-pipeline-part-3-bbfd257215d8
+   - *Summary*: Deep dive into how the Android graphics subsystem transforms a tree of Kotlin objects into a smooth 60 FPS frame stream using DisplayLists, HardwareRenderer, and GPU rendering.
+
+2. **From Icon Click to onCreate: The Zygote Process & App Startup (Part 2)**
+   - *Date*: Jan 2026
+   - *URL*: https://medium.com/@kareemessam.me/from-icon-click-to-oncreate-the-zygote-process-app-startup-part-2-b6058079543e
+   - *Summary*: Technical breakdown of the Android Zygote process, process forking, memory preloading, and lifecycle initialization up to Activity.onCreate.
+
+3. **From Kotlin Code to APK: What Actually Happens When You Press “Run” (Part 1)**
+   - *Date*: Dec 2025
+   - *URL*: https://medium.com/@kareemessam.me/from-kotlin-code-to-apk-what-actually-happens-when-you-press-run-part-1-88aaded04719
+   - *Summary*: Exploration of the Android compilation pipeline: javac/kotlinc, D8 desugaring & dexing, R8 code shrinking and obfuscation, and APK/AAB packaging.
+
+4. **Why C Makes You Take Out the Garbage Yourself!**
+   - *Date*: Jun 2025
+   - *URL*: https://medium.com/@kareemessam.me/why-c-makes-you-take-out-the-garbage-yourself-4903337a6b4a
+   - *Summary*: Systems engineering perspective on memory allocation (`malloc`/`free`), stack vs heap management, fragmentation, and leak prevention algorithms.

@@ -1,0 +1,84 @@
+# Kareem Essam — Software Engineer
+
+> Software Engineer specializing in Mobile (Android, Flutter, Kotlin Multiplatform) and Backend systems (Spring Boot, Node.js, PostgreSQL). Creator of Besor3a (live on Google Play) and Android Intern at Pixalab AI.
+
+For full-length resume, in-depth project architecture breakdowns, and technical articles, see: [Full LLM Documentation](https://kareemessam.dev/llms-full.txt)
+
+---
+
+## Quick Summary
+- **Name**: Kareem Essam
+- **Role**: Software Engineer (Mobile & Backend)
+- **Location**: Cairo, Egypt
+- **Email**: kareemessam.me@gmail.com
+- **Phone**: +20 1554158037
+- **Website**: https://kareemessam.dev
+- **GitHub**: https://github.com/kareemessam09
+- **LinkedIn**: https://linkedin.com/in/kareemessam09
+- **Resume**: https://kareemessam.dev/KareemEssamCv.pdf
+
+---
+
+## Core Competencies & Tech Stack
+- **Mobile Development**: Native Android (Kotlin, Jetpack Compose, MVVM, MVI, Hilt, Coroutines, Flow, Room, Retrofit, WorkManager, DataStore), Flutter & Dart, Kotlin Multiplatform (KMP), Compose Multiplatform.
+- **Backend & Cloud**: Java, Spring Boot, Node.js, RESTful APIs, PostgreSQL, Docker, Firebase, Firestore.
+- **AI / ML Interop**: ONNX Runtime, BERT, NLP tokenization, OpenAI API integration.
+- **Tools & Methodologies**: Git/GitHub, Android Studio, Gradle, JUnit, Espresso, CI/CD, Agile/Scrum.
+
+---
+
+## Key Projects
+
+### 1. Besor3a (Multi-Role E-Commerce & Delivery Platform)
+- **Live Google Play Store**: https://play.google.com/store/apps/details?id=com.kareem09.besor3a
+- **Tech Stack**: Flutter, Node.js, Firebase, Google Play Store
+- **Details**: Full-scale multi-role e-commerce and delivery ecosystem for Al-Salhia Al-Jadida featuring 4 distinct user interfaces in a single app (Customer, Merchant, Driver, Admin). Includes real-time order tracking, add-ons/custom items, quota-based delivery dispatching, and demographic analytics.
+
+### 2. GitMatch (Developer Networking Platform)
+- **Repository**: https://github.com/kareemessam09/GitMatch
+- **Tech Stack**: Kotlin Multiplatform (KMP), Java Spring Boot, PostgreSQL, Docker, Compose Multiplatform
+- **Details**: Tinder-style swiping interface for developers to discover collaborators and open-source projects. Shared KMP business logic across Android and iOS with a robust Spring Boot REST backend with JWT authentication.
+
+### 3. GeoQuest (Location-Based Treasure Hunt App)
+- **Repository**: https://github.com/kareemessam09/GeoQuest
+- **Tech Stack**: Kotlin, Jetpack Compose, Hilt, OSMdroid, Geofencing API
+- **Details**: Interactive treasure hunt application utilizing Android Geofencing API for real-time proximity events, built with Clean Architecture and interactive maps.
+
+### 4. Financial NER Library (Banking Message Entity Extraction)
+- **Repository**: https://github.com/kareemessam09/BankMessagesTokenizer
+- **Tech Stack**: Kotlin, ONNX Runtime, BERT, NLP
+- **Details**: AI-powered Named Entity Recognition library achieving 90.5% accuracy in extracting financial entities (amounts, dates, merchants) from English and Arabic SMS/banking messages via a hybrid BERT + rule-based architecture.
+
+### 5. Gymify (AI-Powered Workout & Fitness App)
+- **Repository**: https://github.com/kareemessam09/Gymify
+- **Tech Stack**: Kotlin, Jetpack Compose, Room, MVVM, OpenAI API
+- **Details**: Modern fitness app delivering personalized workout plans with AI recommendations, reactive Flow state, and offline-first Room caching.
+
+### 6. Conan (Digital Wellness & Intelligent Monitoring)
+- **Repository**: https://github.com/kareemessam09/Conan
+- **Tech Stack**: Kotlin, Jetpack Compose, WorkManager, DataStore
+- **Details**: Productivity and digital wellness app achieving 96% detection accuracy using the Android Accessibility framework for real-time content analysis.
+
+---
+
+## Experience & Education
+
+### Experience
+- **Android Intern** @ Pixalab AI (Jul 2026 – Present | Remote)
+  - Built Android UI features in Jetpack Compose, translating Figma designs into responsive production screens.
+  - Implemented MVVM business logic, REST APIs via Retrofit, and reactive state management with Kotlin Flow and Coroutines in an Agile environment.
+- **Mobile Developer** @ Freelance (Jan 2025 – Present | Remote)
+  - Engineered and published Besor3a on the Google Play Store.
+  - Architected multi-role client/seller/driver interfaces with Node.js backend and real-time logistics.
+
+### Education
+- **Bachelor of Computer Science**, Suez Canal University (2022 – Expected 2026 | Ismailia, Egypt | GPA: 3.3)
+- **High-level Education**, Ismailia STEM School (2019 – 2022 | Ismailia, Egypt | GPA: 3.8)
+
+---
+
+## Technical Writing & Articles (Medium)
+1. [From XML to Pixels: The UI Rendering Pipeline (Part 3)](https://medium.com/@kareemessam.me/from-xml-to-pixels-the-ui-rendering-pipeline-part-3-bbfd257215d8)
+2. [From Icon Click to onCreate: The Zygote Process & App Startup (Part 2)](https://medium.com/@kareemessam.me/from-icon-click-to-oncreate-the-zygote-process-app-startup-part-2-b6058079543e)
+3. [From Kotlin Code to APK: What Actually Happens When You Press “Run” (Part 1)](https://medium.com/@kareemessam.me/from-kotlin-code-to-apk-what-actually-happens-when-you-press-run-part-1-88aaded04719)
+4. [Why C Makes You Take Out the Garbage Yourself!](https://medium.com/@kareemessam.me/why-c-makes-you-take-out-the-garbage-yourself-4903337a6b4a)
