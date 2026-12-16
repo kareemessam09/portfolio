@@ -16,8 +16,6 @@ export const personalInfo = {
   roles: ["Software Engineer", "Full-Stack Developer", "Backend Engineer", "Next Hokage"],
   summary:
     "Software engineer who builds products end to end — from web and mobile interfaces through APIs, data and deployment. I ship production software at Pixalab AI, founded Yaretny.me, and have released client apps on Google Play and the App Store.",
-  closingQuote:
-    "I debug for fun, ship on optimism, and call it character development.",
   resumeLink: withBase("KareemEssamCv.pdf"),
   email: "kareemessam.me@gmail.com",
   phone: "+20 1554158037",
