@@ -1,15 +1,16 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, Briefcase, Code, FileText, Layers, Mail } from "lucide-react";
+import { ArrowDown, Briefcase, Code, FileText, Layers, Mail, MapPin } from "lucide-react";
 import { FiGithub as Github, FiLinkedin as Linkedin } from "react-icons/fi";
 import { personalInfo } from "../data";
 
 /* Credible roles first, the Naruto wink rides last */
-const HERO_ROLES = ["Software Engineer", "Full-Stack Developer", "Product Builder", "Next Hokage"];
+const HERO_ROLES = ["Software Engineer", "Full-Stack Developer", "Backend Engineer", "Next Hokage"];
 
 const HERO_STATS = [
   { icon: Layers, text: "End-to-end product engineering" },
   { icon: Code, text: "Web, mobile & backend systems" },
+  { icon: MapPin, text: personalInfo.location },
   { icon: Briefcase, text: "Software Engineer @ Pixalab AI" },
 ];
 
@@ -108,10 +109,6 @@ export default function Hero() {
         overflow: "hidden",
       }}
     >
-      {/* Ambient gradient orbs */}
-      <div className="hero-glow" style={{ top: "5%", left: "10%", background: "var(--glow-color)" }} />
-      <div className="hero-glow" style={{ bottom: "15%", right: "5%", background: "var(--accent-secondary)", width: "400px", height: "400px" }} />
-
       {/* Grid overlay */}
       <div
         style={{
@@ -119,7 +116,7 @@ export default function Hero() {
           inset: 0,
           backgroundImage: "linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px)",
           backgroundSize: "72px 72px",
-          opacity: 0.3,
+          opacity: 0.22,
           pointerEvents: "none",
         }}
       />
@@ -142,34 +139,6 @@ export default function Hero() {
       >
         {/* Left: text content */}
         <div style={{ flex: "1 1 480px", minWidth: 0 }}>
-          <motion.div variants={childVariants} style={{ marginBottom: "1.5rem" }}>
-            <span
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "0.5rem",
-                padding: "0.35rem 0.9rem",
-                fontSize: "0.75rem",
-                fontFamily: '"JetBrains Mono", monospace',
-                color: "var(--accent)",
-                background: "var(--accent-soft)",
-                border: "1px solid var(--accent-border)",
-                borderRadius: "999px",
-              }}
-            >
-              <span
-                style={{
-                  width: "6px",
-                  height: "6px",
-                  borderRadius: "50%",
-                  background: "var(--accent-green)",
-                  boxShadow: "0 0 8px var(--accent-green)",
-                }}
-              />
-              Available for opportunities
-            </span>
-          </motion.div>
-
           <motion.h1
             variants={childVariants}
             style={{
@@ -212,8 +181,7 @@ export default function Hero() {
           >
             I build products end to end — web and mobile interfaces, APIs, data and
             deployment. I&apos;ve shipped production software at Pixalab AI, founded
-            Yaretny.me, and released client apps on Google Play and the App Store. I care
-            about clean architecture, reliable backends and interfaces that feel fast.
+            Yaretny.me, and released client apps on Google Play and the App Store.
           </motion.p>
 
           <motion.div
@@ -328,27 +296,18 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* Right: highlighted portrait */}
+        {/* Right: portrait */}
         <motion.div
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.9, delay: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="hero-photo-wrap"
         >
-          <span className="hero-photo-backdrop" aria-hidden="true" />
-          <span className="hero-photo-dots" aria-hidden="true" />
           <img
             src={personalInfo.photo}
             alt={personalInfo.name}
             className="hero-photo"
           />
-          <div className="hero-photo-badge">
-            <span className="hero-photo-pulse" aria-hidden="true" />
-            <span className="hero-photo-badge-text">
-              <strong>Software Engineer</strong>
-              <small>Cairo · Open to work</small>
-            </span>
-          </div>
         </motion.div>
       </motion.div>
 

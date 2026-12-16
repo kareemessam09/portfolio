@@ -80,7 +80,7 @@ export default function Experience() {
     <section id="experience" className="section-border" style={{ padding: "6rem 0" }}>
       <div className="container-main">
         <RevealOnScroll>
-          <SectionHeading label="// experience" title="Experience & Impact" />
+          <SectionHeading label="// experience" title="Experience" />
         </RevealOnScroll>
 
         {/* Work experience timeline */}
