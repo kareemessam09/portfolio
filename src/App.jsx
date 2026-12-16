@@ -13,8 +13,8 @@ export default function App() {
         <Navbar />
         <main style={{ position: "relative", zIndex: 1 }}>
           <Hero />
-          <Work />
           <Experience />
+          <Work />
           <Blog />
           <Contact />
         </main>

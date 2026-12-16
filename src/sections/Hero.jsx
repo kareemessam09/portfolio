@@ -1,16 +1,15 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, Briefcase, FileText, Layers, Mail } from "lucide-react";
+import { ArrowDown, Briefcase, Code, FileText, Layers, Mail } from "lucide-react";
 import { FiGithub as Github, FiLinkedin as Linkedin } from "react-icons/fi";
-import { IoLogoGooglePlaystore } from "react-icons/io5";
 import { personalInfo } from "../data";
 
 /* Credible roles first, the Naruto wink rides last */
-const HERO_ROLES = ["Software Engineer", "Android Engineer", "Flutter Builder", "Next Hokage"];
+const HERO_ROLES = ["Software Engineer", "Full-Stack Developer", "Product Builder", "Next Hokage"];
 
 const HERO_STATS = [
-  { icon: IoLogoGooglePlaystore, text: "2 apps live on Play Store & App Store" },
-  { icon: Layers, text: "Full-stack, end-to-end" },
+  { icon: Layers, text: "End-to-end product engineering" },
+  { icon: Code, text: "Web, mobile & backend systems" },
   { icon: Briefcase, text: "Software Engineer @ Pixalab AI" },
 ];
 
@@ -182,9 +181,9 @@ export default function Hero() {
               margin: "0 0 0.5rem",
             }}
           >
-            I build mobile apps
+            I build software
             <br />
-            that actually <span style={{ color: "var(--accent)" }}>ship</span>.
+            that actually <span style={{ color: "var(--accent)" }}>ships</span>.
           </motion.h1>
 
           <motion.div
@@ -211,11 +210,10 @@ export default function Hero() {
               marginBottom: "2rem",
             }}
           >
-            I build the whole product, not just the screen: Kotlin and Jetpack Compose on
-            Android, Flutter and Kotlin Multiplatform when one app has to reach both stores,
-            and the NestJS, Node.js and Spring Boot services behind them. Two client apps of
-            mine are live on Google Play and the App Store, and I ship production features at
-            Pixalab AI today.
+            I build products end to end — web and mobile interfaces, APIs, data and
+            deployment. I&apos;ve shipped production software at Pixalab AI, founded
+            Yaretny.me, and released client apps on Google Play and the App Store. I care
+            about clean architecture, reliable backends and interfaces that feel fast.
           </motion.p>
 
           <motion.div
@@ -248,7 +246,7 @@ export default function Hero() {
                 e.currentTarget.style.transform = "translateY(0)";
               }}
             >
-              View Work
+              View Projects
               <ArrowDown size={15} />
             </a>
             <a
@@ -330,21 +328,27 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* Right: profile photo */}
+        {/* Right: highlighted portrait */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
+          initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.9, delay: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="hero-photo-wrap"
         >
-          <div className="hero-photo-frame">
-            <img
-              src={personalInfo.photo}
-              alt={personalInfo.name}
-              className="hero-photo"
-            />
+          <span className="hero-photo-backdrop" aria-hidden="true" />
+          <span className="hero-photo-dots" aria-hidden="true" />
+          <img
+            src={personalInfo.photo}
+            alt={personalInfo.name}
+            className="hero-photo"
+          />
+          <div className="hero-photo-badge">
+            <span className="hero-photo-pulse" aria-hidden="true" />
+            <span className="hero-photo-badge-text">
+              <strong>Software Engineer</strong>
+              <small>Cairo · Open to work</small>
+            </span>
           </div>
-          <span className="hero-status-dot" aria-hidden="true" />
         </motion.div>
       </motion.div>
 

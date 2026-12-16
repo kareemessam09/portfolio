@@ -13,9 +13,9 @@ export const personalInfo = {
   location: "Cairo, Egypt",
   headline: "Software Engineer",
   photo: withBase("mee.jpg"),
-  roles: ["Software Engineer", "Mobile Developer", "Full-Stack Builder", "Next Hokage"],
+  roles: ["Software Engineer", "Full-Stack Developer", "Product Builder", "Next Hokage"],
   summary:
-    "Android engineer who builds the whole product, not just the screen: from the client app through the API and the data behind it. Two client apps live on Google Play and the App Store, with production features shipping at Pixalab AI today.",
+    "Software engineer who builds products end to end — from web and mobile interfaces through APIs, data and deployment. I ship production software at Pixalab AI, founded Yaretny.me, and have released client apps on Google Play and the App Store.",
   closingQuote:
     "I debug for fun, ship on optimism, and call it character development.",
   resumeLink: withBase("KareemEssamCv.pdf"),
@@ -29,8 +29,8 @@ export const personalInfo = {
 };
 
 export const navLinks = [
-  { label: "Work", href: "#work" },
   { label: "Experience", href: "#experience" },
+  { label: "Projects", href: "#work" },
   { label: "Blog", href: "#blog" },
   { label: "Contact", href: "#contact" },
 ];
@@ -43,9 +43,9 @@ export const experience = [
     period: "Jul 2026 – Present",
     stack: ["Kotlin", "Jetpack Compose", "NestJS", "Node.js", "AWS"],
     bullets: [
-      "Built Android features in Jetpack Compose across the app's main user flows, turning Figma designs into production-ready screens.",
-      "Worked on the backend in NestJS and Node.js, and deployed and operated backends on cloud infrastructure, including AWS.",
-      "Implemented MVVM business logic against REST APIs with Retrofit and reactive state with Flow and Coroutines; worked in Agile with Git, code reviews, and unit tests.",
+      "Ship production features across the stack: Kotlin and Jetpack Compose on the client, NestJS and Node.js on the backend.",
+      "Build REST APIs and deploy and operate services on cloud infrastructure, including AWS.",
+      "Implement MVVM presentation logic with Retrofit, Flow and Coroutines, working in Agile with Git, code reviews and unit tests.",
     ],
   },
   {
@@ -55,12 +55,12 @@ export const experience = [
     period: "Present",
     stack: ["Next.js", "React", "TypeScript", "Tailwind", "Spring Boot", "PostgreSQL"],
     bullets: [
-      "Designed and built the platform end to end: an Arabic site where contributors publish a mistake or a decision and what they wish they had done instead, across tracks such as code and learning, freelance and business, design and product and work and career, with publishing by name, masked or anonymous after a review step.",
-      "Built the backend and the web app, and run it on own server infrastructure with self-hosted analytics.",
+      "Designed and built the product end to end: an Arabic platform where contributors publish a mistake or a decision and what they wish they had done instead, across tracks such as code and learning, freelance and business, design and product, and work and career, with publishing by name, masked or anonymous after a review step.",
+      "Built the web app and backend, and run the service on self-managed server infrastructure with self-hosted analytics.",
     ],
   },
   {
-    title: "Mobile Developer",
+    title: "Full-Stack Developer",
     company: "Freelance",
     location: "Remote",
     period: "Jan 2025 – Present",
@@ -71,11 +71,10 @@ export const experience = [
         period: "Present",
         stack: ["Next.js", "TypeScript", "PostgreSQL backend"],
         bullets: [
-          "Serves 11 branches with role-based access for super admin, branch manager, cashier, technician and partner.",
-          "A cashier app and a client mobile app on the same backend.",
-          "Per-staff salary and commission terms feeding payroll.",
-          "Financial reporting by day, week, month and custom date range, with profit calculated from revenue minus staff cost and expenses.",
-          "A service and package catalog with promotions.",
+          "Built a multi-branch salon management platform serving 11 branches with role-based access for super admin, branch manager, cashier, technician and partner.",
+          "Shipped a cashier app and a client mobile app on one shared backend.",
+          "Modeled per-staff salary and commission terms feeding payroll, plus financial reporting by day, week, month and custom date range with profit calculated from revenue minus staff cost and expenses.",
+          "Built a service and package catalog with promotions.",
         ],
       },
       {
@@ -84,12 +83,12 @@ export const experience = [
         period: "Present",
         stack: ["Kotlin", "Node.js"],
         bullets: [
-          "Built the order logic in the Kotlin app and the Node.js backend, and ran the server deployment.",
+          "Built the order workflow across the Kotlin client and Node.js backend, and owned server deployment.",
         ],
       },
       {
         name: "Besor3a Ecosystem",
-        note: "Four-role delivery and e-commerce app for Al-Salhia Al-Jadida",
+        note: "Four-role delivery and e-commerce platform for Al-Salhia Al-Jadida",
         period: "Present",
         stack: ["Flutter", "Node.js"],
         links: [
@@ -99,9 +98,9 @@ export const experience = [
           },
         ],
         bullets: [
-          "Built a single Flutter app with four roles (Client, Seller, Driver, Admin), role-based routing, and authentication against a shared Node.js REST backend.",
-          "Built real-time logistics flows: live order tracking, driver dispatch, and push notifications, syncing order state across all four roles.",
-          "Implemented product catalog browsing, seller media uploads, cart, and checkout flows with offline-tolerant caching for low-bandwidth networks.",
+          "Engineered a single Flutter app with four roles (Client, Seller, Driver, Admin), role-based routing, and authentication against a shared Node.js REST backend.",
+          "Built real-time logistics flows: live order tracking, driver dispatch and push notifications, syncing order state across all four roles.",
+          "Implemented catalog browsing, seller media uploads, cart and checkout flows with offline-tolerant caching for low-bandwidth networks.",
           "Managed the Google Play release: app signing, store listing compliance and staged rollout.",
         ],
       },
@@ -156,10 +155,10 @@ export const projects = [
     category: "KMP · Backend",
     featured: true,
     summary:
-      "A developer networking app built on one shared business-logic layer, with a secured REST backend behind it.",
+      "A developer networking product built on one shared business-logic layer, backed by a secured REST API.",
     details: [
-      "Architected the app around a shared Kotlin Multiplatform business logic layer used by the Android and iOS clients.",
-      "Built the REST backend in Spring Boot with Spring Security and JWT authentication on PostgreSQL.",
+      "Architected a shared Kotlin Multiplatform business logic layer consumed by the Android and iOS clients.",
+      "Built the REST backend in Spring Boot with Spring Security, JWT authentication and PostgreSQL.",
     ],
     tags: ["Kotlin Multiplatform", "Compose Multiplatform", "Spring Boot", "PostgreSQL", "Docker"],
     links: [
@@ -169,12 +168,12 @@ export const projects = [
   {
     title: "GeoQuest",
     year: "2026",
-    category: "Android",
+    category: "Geospatial · Mobile",
     featured: true,
     summary:
-      "A location-based treasure hunt where the map itself triggers what happens next.",
+      "A location-based treasure hunt product where the map itself triggers what happens next.",
     details: [
-      "Built an interactive location-based treasure hunt app that uses the Geofencing API to trigger proximity-based events, on OpenStreetMap tiles with no API keys.",
+      "Built an interactive location-based treasure hunt app using the Geofencing API to trigger proximity-based events on OpenStreetMap tiles with no API keys.",
       "Structured the codebase with Hilt dependency injection and Clean Architecture.",
     ],
     tags: ["Kotlin", "Jetpack Compose", "Hilt", "OSMdroid SDK", "Geofencing API"],
@@ -188,9 +187,9 @@ export const projects = [
     category: "KMP · Dev tooling",
     featured: true,
     summary:
-      "An unofficial Kotlin Multiplatform client for the Openship deployment platform: logs, server monitoring, redeploy and rollback.",
+      "An unofficial cross-platform client for the Openship deployment platform: logs, server monitoring, redeploy and rollback.",
     details: [
-      "Built an unofficial Kotlin Multiplatform client for the Openship deployment platform: SSE logs and server monitoring.",
+      "Built an unofficial Kotlin Multiplatform client for the Openship deployment platform with SSE logs and server monitoring.",
       "Wired redeploy and rollback through an MCP client with runtime tool discovery, and shipped v0.2.0 through a CI pipeline.",
     ],
     tags: ["Kotlin Multiplatform", "Compose Multiplatform", "Ktor", "Koin"],
@@ -204,7 +203,7 @@ export const projects = [
     category: "Flutter · Node.js",
     featured: false,
     summary:
-      "One Flutter app for clients, sellers, drivers and admins, with real-time order tracking on a shared Node.js backend. Live on Google Play and the App Store, 52+ active users.",
+      "A four-role delivery and e-commerce platform for clients, sellers, drivers and admins, with real-time order tracking on a shared Node.js backend. Live on Google Play and the App Store with 52+ active users.",
     tags: ["Flutter", "Node.js", "Firebase", "Google Play", "App Store"],
     links: [
       {
@@ -216,7 +215,7 @@ export const projects = [
   {
     title: "BankMessagesTokenizer",
     year: "2025",
-    category: "Kotlin · On-device ML",
+    category: "On-device ML · Kotlin",
     featured: false,
     summary:
       "A Kotlin library that pulls bank, card, amount, date, merchant and transaction-type entities out of Arabic and English banking messages, with a BERT model through ONNX Runtime and rule-based post-processing. Measured at 90.5% extraction accuracy.",
@@ -231,10 +230,10 @@ export const projects = [
   {
     title: "Gymify",
     year: "2025",
-    category: "Android",
+    category: "Mobile · AI",
     featured: false,
     summary:
-      "A fitness app delivering personalized workout plans with AI recommendations, MVVM with repository pattern, reactive Flow state, and offline-first caching.",
+      "A fitness product delivering personalized workout plans with AI recommendations, backed by MVVM, reactive Flow state and offline-first caching.",
     tags: ["Kotlin", "Jetpack Compose", "Room", "MVVM", "OpenAI API"],
     links: [
       { label: "GitHub", href: "https://github.com/kareemessam09/Gymify" },
@@ -243,10 +242,10 @@ export const projects = [
   {
     title: "Conan",
     year: "2025",
-    category: "Android",
+    category: "Mobile · Productivity",
     featured: false,
     summary:
-      "A digital wellness app for productivity through content monitoring, at 96% detection accuracy using the Accessibility framework for real-time analysis.",
+      "A digital wellness product for productivity through content monitoring, with 96% detection accuracy using the Accessibility framework for real-time analysis.",
     tags: ["Kotlin", "Jetpack Compose", "WorkManager", "DataStore"],
     links: [
       { label: "GitHub", href: "https://github.com/kareemessam09/Conan" },

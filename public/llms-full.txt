@@ -7,7 +7,7 @@ This document contains the complete technical portfolio, experience history, pro
 ## 1. Personal & Contact Information
 - **Full Name**: Kareem Essam
 - **Headline**: Software Engineer at Pixalab AI
-- **Focus**: Android (Jetpack Compose), Kotlin Multiplatform, Flutter, and the NestJS, Node.js and Spring Boot backends behind them
+- **Focus**: Full-stack product engineering across web, mobile and backend systems
 - **Location**: Cairo, Egypt (open to relocation)
 - **Email**: kareemessam.me@gmail.com
 - **Phone**: +20 1554158037
@@ -21,7 +21,7 @@ This document contains the complete technical portfolio, experience history, pro
 ---
 
 ## 2. Professional Summary
-Android engineer who builds the whole product, not just the screen: from the client app through the API and the data behind it. Two client apps live on Google Play and the App Store, and production features ship at Pixalab AI today.
+Software engineer who builds products end to end — from web and mobile interfaces through APIs, data and deployment. I ship production software at Pixalab AI, founded Yaretny.me, and have released client apps on Google Play and the App Store.
 
 ---
 
@@ -30,13 +30,13 @@ Android engineer who builds the whole product, not just the screen: from the cli
 ### Backend & Data
 NestJS, Node.js, PostgreSQL, Spring Boot, REST APIs, JWT, Docker.
 
-### Programming Languages
+### Languages
 TypeScript, JavaScript, SQL, Kotlin, Java, Dart, Python.
 
-### Mobile & Web
+### App & Web
 Jetpack Compose, Kotlin Multiplatform (KMP), Compose Multiplatform, Flutter, Android SDK, MVVM, MVI, Hilt, Coroutines, Flow, Room, Retrofit, WorkManager, DataStore, Next.js, React, Tailwind.
 
-### Tools
+### Tools & Testing
 Git/GitHub, Gradle, Android Studio, Firebase, ONNX Runtime, JUnit.
 
 ### Spoken Languages
@@ -50,42 +50,41 @@ Arabic (Native), English (B2+).
 - **Period**: Jul 2026 – Present
 - **Location**: Remote
 - **Key contributions**:
-  - Built Android features in Jetpack Compose across the app's main user flows, turning Figma designs into production-ready screens.
-  - Worked on the backend in NestJS and Node.js, and deployed and operated backends on cloud infrastructure, including AWS.
-  - Implemented MVVM business logic against REST APIs with Retrofit and reactive state with Flow and Coroutines; worked in Agile with Git, code reviews and unit tests.
+  - Ship production features across the stack: Kotlin and Jetpack Compose on the client, NestJS and Node.js on the backend.
+  - Build REST APIs and deploy and operate services on cloud infrastructure, including AWS.
+  - Implement MVVM presentation logic with Retrofit, Flow and Coroutines, working in Agile with Git, code reviews and unit tests.
 
 ### Founder and Developer — Yaretny.me
 - **Period**: Present
 - **Link**: https://yaretny.me
 - **Stack**: Next.js, React, TypeScript, Tailwind, Spring Boot, PostgreSQL
 - **Key contributions**:
-  - Designed and built the platform end to end: an Arabic site where contributors publish a mistake or a decision and what they wish they had done instead, across tracks such as code and learning, freelance and business, design and product and work and career, with publishing by name, masked or anonymous after a review step.
-  - Built the backend and the web app, and runs it on own server infrastructure with self-hosted analytics.
+  - Designed and built the product end to end: an Arabic platform where contributors publish a mistake or a decision and what they wish they had done instead, across tracks such as code and learning, freelance and business, design and product, and work and career, with publishing by name, masked or anonymous after a review step.
+  - Built the web app and backend, and run the service on self-managed server infrastructure with self-hosted analytics.
 
-### Mobile Developer — Freelance
+### Full-Stack Developer — Freelance
 - **Period**: Jan 2025 – Present
 - **Location**: Remote
 
 #### Bolbol — Multi-branch salon management platform
 - **Stack**: Next.js, TypeScript, PostgreSQL backend
-- **Availability**: Google Play, App Store
 - **Details**:
-  - Serves 11 branches with role-based access for super admin, branch manager, cashier, technician and partner.
-  - A cashier app and a client mobile app on the same backend.
-  - Per-staff salary and commission terms feeding payroll.
-  - Financial reporting by day, week, month and custom date range, with profit calculated from revenue minus staff cost and expenses.
-  - A service and package catalog with promotions.
+  - Built a multi-branch salon management platform serving 11 branches with role-based access for super admin, branch manager, cashier, technician and partner.
+  - Shipped a cashier app and a client mobile app on one shared backend.
+  - Modeled per-staff salary and commission terms feeding payroll, plus financial reporting by day, week, month and custom date range with profit calculated from revenue minus staff cost and expenses.
+  - Built a service and package catalog with promotions.
 
 #### Rahim — Home-nursing app
-- **Details**: Request a nurse to come to your home. Built the order logic in the Kotlin app and the Node.js backend, and ran the server deployment.
+- **Stack**: Kotlin, Node.js
+- **Details**: Home-nursing app where users request a nurse to come to their home. Built the order workflow across the Kotlin client and Node.js backend, and owned server deployment.
 
-#### Besor3a Ecosystem
+#### Besor3a Ecosystem — Four-role delivery and e-commerce platform
 - **Stack**: Flutter, Node.js
-- **Availability**: Google Play, App Store
+- **Link**: https://play.google.com/store/apps/details?id=com.kareem09.besor3a
 - **Details**:
-  - Built a single Flutter app for Al-Salhia Al-Jadida with four roles (Client, Seller, Driver, Admin), role-based routing, and authentication against a shared Node.js REST backend.
-  - Built real-time logistics flows: live order tracking, driver dispatch, and push notifications, syncing order state across all four roles.
-  - Implemented product catalog browsing, seller media uploads, cart, and checkout flows with offline-tolerant caching for low-bandwidth networks.
+  - Engineered a single Flutter app with four roles (Client, Seller, Driver, Admin), role-based routing, and authentication against a shared Node.js REST backend.
+  - Built real-time logistics flows: live order tracking, driver dispatch and push notifications, syncing order state across all four roles.
+  - Implemented catalog browsing, seller media uploads, cart and checkout flows with offline-tolerant caching for low-bandwidth networks.
   - Managed the Google Play release: app signing, store listing compliance and staged rollout.
 
 ---
@@ -96,42 +95,43 @@ Arabic (Native), English (B2+).
 - **Year**: 2026
 - **Stack**: Kotlin Multiplatform, Compose Multiplatform, Spring Boot, PostgreSQL, Docker
 - **Repository**: https://github.com/kareemessam09/GitMatch
-- **Details**: Architected a developer networking app around a shared Kotlin Multiplatform business logic layer used by the Android and iOS clients. Built the REST backend in Spring Boot with Spring Security and JWT authentication on PostgreSQL.
+- **Details**: A developer networking product built on one shared business-logic layer, backed by a secured REST API. Architected a shared Kotlin Multiplatform business logic layer consumed by the Android and iOS clients. Built the REST backend in Spring Boot with Spring Security, JWT authentication and PostgreSQL.
 
 ### 2. GeoQuest
 - **Year**: 2026
 - **Stack**: Kotlin, Jetpack Compose, Hilt, OSMdroid SDK, Geofencing API
 - **Repository**: https://github.com/kareemessam09/GeoQuest
-- **Details**: Built an interactive location-based treasure hunt app that uses the Geofencing API to trigger proximity-based events, on OpenStreetMap tiles with no API keys. Structured the codebase with Hilt dependency injection and Clean Architecture.
+- **Details**: A location-based treasure hunt product where the map itself triggers what happens next. Built an interactive location-based treasure hunt app using the Geofencing API to trigger proximity-based events on OpenStreetMap tiles with no API keys. Structured the codebase with Hilt dependency injection and Clean Architecture.
 
 ### 3. Openship
+- **Year**: 2026
 - **Stack**: Kotlin Multiplatform, Compose Multiplatform, Ktor, Koin
 - **Repository**: https://github.com/kareemessam09/Openship-App
-- **Details**: Built an unofficial Kotlin Multiplatform client for the Openship deployment platform: SSE logs and server monitoring. Wired redeploy and rollback through an MCP client with runtime tool discovery, and shipped v0.2.0 through a CI pipeline. This is an independent client, not the Openship platform itself.
+- **Details**: An unofficial cross-platform client for the Openship deployment platform: logs, server monitoring, redeploy and rollback. Built with Kotlin Multiplatform, with SSE logs and server monitoring, redeploy and rollback wired through an MCP client with runtime tool discovery, and v0.2.0 shipped through a CI pipeline. This is an independent client, not the Openship platform itself.
 
 ### 4. Besor3a Ecosystem
 - **Year**: 2025
 - **Stack**: Flutter, Node.js
 - **Link**: https://play.google.com/store/apps/details?id=com.kareem09.besor3a
-- **Details**: A single Flutter app with four roles (Client, Seller, Driver, Admin), role-based routing, and real-time logistics on a shared Node.js REST backend, with offline-tolerant caching for low-bandwidth networks. Live on Google Play and the App Store, with 52+ active users.
+- **Details**: A four-role delivery and e-commerce platform for clients, sellers, drivers and admins, with real-time order tracking on a shared Node.js backend. Live on Google Play and the App Store with 52+ active users. Engineered a single Flutter app with role-based routing and authentication against a shared Node.js REST backend, real-time logistics flows including live order tracking, driver dispatch and push notifications, and catalog browsing, seller media uploads, cart and checkout with offline-tolerant caching for low-bandwidth networks.
 
 ### 5. BankMessagesTokenizer
 - **Year**: 2025
 - **Stack**: Kotlin, ONNX Runtime, BERT
 - **Repository**: https://github.com/kareemessam09/BankMessagesTokenizer
-- **Details**: Built a Kotlin library that pulls bank, card, amount, date, merchant and transaction-type entities out of Arabic and English banking messages, running a BERT model through ONNX Runtime with rule-based post-processing. Measured at 90.5% extraction accuracy.
+- **Details**: An on-device ML library that pulls bank, card, amount, date, merchant and transaction-type entities out of Arabic and English banking messages, running a BERT model through ONNX Runtime with rule-based post-processing. Measured at 90.5% extraction accuracy.
 
 ### 6. Gymify
 - **Year**: 2025
 - **Stack**: Kotlin, Jetpack Compose, Room, MVVM, OpenAI API
 - **Repository**: https://github.com/kareemessam09/Gymify
-- **Details**: A modern fitness app delivering personalized workout plans with AI-powered recommendations, MVVM with repository pattern, reactive Flow state, and offline-first Room caching.
+- **Details**: A fitness product delivering personalized workout plans with AI recommendations, backed by MVVM, reactive Flow state and offline-first Room caching.
 
 ### 7. Conan
 - **Year**: 2025
 - **Stack**: Kotlin, Jetpack Compose, WorkManager, DataStore
 - **Repository**: https://github.com/kareemessam09/Conan
-- **Details**: A digital wellness Android app for productivity through content monitoring, at 96% detection accuracy using the Accessibility framework for real-time analysis.
+- **Details**: A digital wellness product for productivity through content monitoring, with 96% detection accuracy using the Accessibility framework for real-time analysis.
 
 ---
 

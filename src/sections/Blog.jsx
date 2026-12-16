@@ -28,8 +28,8 @@ export default function Blog() {
 
         <RevealOnScroll delay={0.05}>
           <p className="blog-intro">
-            Notes on the layers under the app: how Android starts a process, how Kotlin
-            turns into an APK, how a frame gets drawn, and one on C memory.
+            Notes on the systems under the software: how a mobile OS starts a process,
+            how Kotlin compiles into an app, how a frame gets drawn, and one on C memory.
           </p>
         </RevealOnScroll>
 

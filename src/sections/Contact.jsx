@@ -39,7 +39,7 @@ export default function Contact() {
               Let&apos;s build something.
             </h2>
             <p style={{ fontSize: "0.95rem", lineHeight: 1.7, color: "var(--text-secondary)", marginBottom: "2.5rem" }}>
-              Got a project in mind, an interesting idea, or just want to connect?
+              Have a product to build, a system to scale, or just want to connect?
               I&apos;m always open to a good conversation.
             </p>
           </div>

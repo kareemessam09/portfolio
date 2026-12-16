@@ -25,21 +25,21 @@ const SKILL_GROUPS = [
   },
   {
     key: "languages",
-    label: "Programming",
+    label: "Languages",
     icon: <Code size={18} />,
     color: "var(--accent)",
     items: skills.languages,
   },
   {
     key: "mobile",
-    label: "Mobile & Web",
+    label: "App & Web",
     icon: <Smartphone size={18} />,
     color: "var(--accent-green)",
     items: skills.mobile,
   },
   {
     key: "tools",
-    label: "Tools",
+    label: "Tools & Testing",
     icon: <Wrench size={18} />,
     color: "var(--accent-orange)",
     items: skills.tools,
@@ -80,7 +80,7 @@ export default function Experience() {
     <section id="experience" className="section-border" style={{ padding: "6rem 0" }}>
       <div className="container-main">
         <RevealOnScroll>
-          <SectionHeading label="// experience" title="Where I've Worked" />
+          <SectionHeading label="// experience" title="Experience & Impact" />
         </RevealOnScroll>
 
         {/* Work experience timeline */}

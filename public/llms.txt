@@ -1,6 +1,6 @@
 # Kareem Essam — Software Engineer
 
-> Software Engineer at Pixalab AI. Android engineer who builds the whole product, not just the screen: from the client app through the API and the data behind it. Two client apps live on Google Play and the App Store.
+> Software Engineer at Pixalab AI building products end to end: web and mobile interfaces, APIs, data and deployment. Founder of Yaretny.me, with client apps live on Google Play and the App Store.
 
 For full-length project breakdowns, experience history and technical articles, see: [Full LLM Documentation](https://kareemessam.dev/llms-full.txt)
 
@@ -9,7 +9,7 @@ For full-length project breakdowns, experience history and technical articles, s
 ## Quick Summary
 - **Name**: Kareem Essam
 - **Role**: Software Engineer at Pixalab AI
-- **Focus**: Android (Jetpack Compose), Kotlin Multiplatform, Flutter, and the backends behind them
+- **Focus**: Full-stack product engineering across web, mobile and backend systems
 - **Location**: Cairo, Egypt (open to relocation)
 - **Email**: kareemessam.me@gmail.com
 - **Phone**: +20 1554158037
@@ -24,9 +24,9 @@ For full-length project breakdowns, experience history and technical articles, s
 
 ## Core Competencies & Tech Stack
 - **Backend & Data**: NestJS, Node.js, PostgreSQL, Spring Boot, REST APIs, JWT, Docker.
-- **Programming Languages**: TypeScript, JavaScript, SQL, Kotlin, Java, Dart, Python.
-- **Mobile & Web**: Jetpack Compose, Kotlin Multiplatform (KMP), Compose Multiplatform, Flutter, Android SDK, MVVM, MVI, Hilt, Coroutines, Flow, Room, Retrofit, WorkManager, DataStore, Next.js, React, Tailwind.
-- **Tools**: Git/GitHub, Gradle, Android Studio, Firebase, ONNX Runtime, JUnit.
+- **Languages**: TypeScript, JavaScript, SQL, Kotlin, Java, Dart, Python.
+- **App & Web**: Jetpack Compose, Kotlin Multiplatform (KMP), Compose Multiplatform, Flutter, Android SDK, MVVM, MVI, Hilt, Coroutines, Flow, Room, Retrofit, WorkManager, DataStore, Next.js, React, Tailwind.
+- **Tools & Testing**: Git/GitHub, Gradle, Android Studio, Firebase, ONNX Runtime, JUnit.
 - **Spoken**: Arabic (Native), English (B2+).
 
 ---
@@ -36,37 +36,37 @@ For full-length project breakdowns, experience history and technical articles, s
 ### 1. GitMatch (Developer Networking Platform, 2026)
 - **Repository**: https://github.com/kareemessam09/GitMatch
 - **Tech Stack**: Kotlin Multiplatform, Compose Multiplatform, Spring Boot, PostgreSQL, Docker
-- **Details**: Developer networking app architected around a shared Kotlin Multiplatform business logic layer used by the Android and iOS clients. REST backend in Spring Boot with Spring Security and JWT authentication on PostgreSQL.
+- **Details**: Developer networking product built on a shared Kotlin Multiplatform business logic layer consumed by the Android and iOS clients. REST backend in Spring Boot with Spring Security, JWT authentication and PostgreSQL.
 
-### 2. GeoQuest (Location-Based Treasure Hunt App, 2026)
+### 2. GeoQuest (Geospatial Product, 2026)
 - **Repository**: https://github.com/kareemessam09/GeoQuest
 - **Tech Stack**: Kotlin, Jetpack Compose, Hilt, OSMdroid SDK, Geofencing API
-- **Details**: Interactive treasure hunt app that uses the Geofencing API to trigger proximity-based events, on OpenStreetMap tiles with no API keys. Codebase structured with Hilt dependency injection and Clean Architecture.
+- **Details**: Interactive location-based treasure hunt product that uses the Geofencing API to trigger proximity-based events on OpenStreetMap tiles with no API keys. Codebase structured with Hilt dependency injection and Clean Architecture.
 
-### 3. Openship (Unofficial Kotlin Multiplatform Client)
+### 3. Openship (Developer Tooling Client, 2026)
 - **Repository**: https://github.com/kareemessam09/Openship-App
 - **Tech Stack**: Kotlin Multiplatform, Compose Multiplatform, Ktor, Koin
-- **Details**: Unofficial Kotlin Multiplatform client for the Openship deployment platform: SSE logs and server monitoring. Redeploy and rollback wired through an MCP client with runtime tool discovery, with v0.2.0 shipped through a CI pipeline. Not affiliated with the Openship platform itself.
+- **Details**: Unofficial Kotlin Multiplatform client for the Openship deployment platform with SSE logs and server monitoring. Redeploy and rollback wired through an MCP client with runtime tool discovery, with v0.2.0 shipped through a CI pipeline. Not affiliated with the Openship platform itself.
 
-### 4. Besor3a Ecosystem (Four-Role Delivery & E-Commerce App, 2025)
+### 4. Besor3a Ecosystem (Four-Role Delivery & E-Commerce Platform, 2025)
 - **Live on Google Play**: https://play.google.com/store/apps/details?id=com.kareem09.besor3a
 - **Tech Stack**: Flutter, Node.js
 - **Details**: Single Flutter app for Al-Salhia Al-Jadida with four roles (Client, Seller, Driver, Admin), role-based routing, and authentication against a shared Node.js REST backend. Real-time logistics flows (live order tracking, driver dispatch, push notifications) syncing order state across all four roles, plus catalog browsing, seller media uploads, cart and checkout with offline-tolerant caching. Google Play release managed end to end: app signing, store listing compliance and staged rollout.
 
-### 5. BankMessagesTokenizer (Banking Message Entity Extraction, 2025)
+### 5. BankMessagesTokenizer (On-Device ML Library, 2025)
 - **Repository**: https://github.com/kareemessam09/BankMessagesTokenizer
 - **Tech Stack**: Kotlin, ONNX Runtime, BERT
 - **Details**: Kotlin library that pulls bank, card, amount, date, merchant and transaction-type entities out of Arabic and English banking messages, running a BERT model through ONNX Runtime with rule-based post-processing. Measured at 90.5% extraction accuracy.
 
-### 6. Gymify (Fitness App, 2025)
+### 6. Gymify (Fitness Product, 2025)
 - **Repository**: https://github.com/kareemessam09/Gymify
 - **Tech Stack**: Kotlin, Jetpack Compose, Room, MVVM, OpenAI API
-- **Details**: Fitness app delivering personalized workout plans with AI recommendations, MVVM with repository pattern, reactive Flow state, and offline-first Room caching.
+- **Details**: Fitness product delivering personalized workout plans with AI recommendations, backed by MVVM, reactive Flow state and offline-first Room caching.
 
-### 7. Conan (Digital Wellness, 2025)
+### 7. Conan (Digital Wellness Product, 2025)
 - **Repository**: https://github.com/kareemessam09/Conan
 - **Tech Stack**: Kotlin, Jetpack Compose, WorkManager, DataStore
-- **Details**: Digital wellness Android app for productivity through content monitoring, at 96% detection accuracy using the Accessibility framework for real-time analysis.
+- **Details**: Digital wellness product for productivity through content monitoring, with 96% detection accuracy using the Accessibility framework for real-time analysis.
 
 ---
 
@@ -74,17 +74,17 @@ For full-length project breakdowns, experience history and technical articles, s
 
 ### Experience
 - **Software Engineer** @ Pixalab AI (Jul 2026 – Present | Remote)
-  - Built Android features in Jetpack Compose across the app's main user flows, turning Figma designs into production-ready screens.
-  - Worked on the backend in NestJS and Node.js, and deployed and operated backends on cloud infrastructure, including AWS.
-  - Implemented MVVM business logic against REST APIs with Retrofit and reactive state with Flow and Coroutines; worked in Agile with Git, code reviews and unit tests.
+  - Ship production features across the stack: Kotlin and Jetpack Compose on the client, NestJS and Node.js on the backend.
+  - Build REST APIs and deploy and operate services on cloud infrastructure, including AWS.
+  - Implement MVVM presentation logic with Retrofit, Flow and Coroutines, working in Agile with Git, code reviews and unit tests.
 - **Founder and Developer** @ Yaretny.me (Present | https://yaretny.me)
-  - Designed and built the platform end to end: an Arabic site where contributors publish a mistake or a decision and what they wish they had done instead, across tracks such as code and learning, freelance and business, design and product and work and career, with publishing by name, masked or anonymous after a review step.
-  - Built the backend and the web app, and runs it on own server infrastructure with self-hosted analytics.
+  - Designed and built the product end to end: an Arabic platform where contributors publish a mistake or a decision and what they wish they had done instead, across tracks such as code and learning, freelance and business, design and product, and work and career, with publishing by name, masked or anonymous after a review step.
+  - Built the web app and backend, and run the service on self-managed server infrastructure with self-hosted analytics.
   - Stack: Next.js, React, TypeScript, Tailwind, Spring Boot, PostgreSQL.
-- **Mobile Developer** @ Freelance (Jan 2025 – Present | Remote)
-  - **Bolbol**, multi-branch salon management platform: serves 11 branches with role-based access for super admin, branch manager, cashier, technician and partner; a cashier app and a client mobile app on the same backend; per-staff salary and commission terms feeding payroll; financial reporting by day, week, month and custom range with profit from revenue minus staff cost and expenses; service and package catalog with promotions. Next.js, TypeScript, PostgreSQL backend. On Google Play and the App Store.
-  - **Rahim**, home-nursing app: built the order logic in the Kotlin app and the Node.js backend, and ran the server deployment.
-  - **Besor3a Ecosystem**, four-role delivery and e-commerce app: see project 4 above.
+- **Full-Stack Developer** @ Freelance (Jan 2025 – Present | Remote)
+  - **Bolbol**, multi-branch salon management platform: built a platform serving 11 branches with role-based access for super admin, branch manager, cashier, technician and partner; shipped a cashier app and a client mobile app on one shared backend; modeled per-staff salary and commission terms feeding payroll, plus financial reporting by day, week, month and custom range with profit from revenue minus staff cost and expenses; built a service and package catalog with promotions. Next.js, TypeScript, PostgreSQL backend.
+  - **Rahim**, home-nursing app: built the order workflow across the Kotlin client and Node.js backend, and owned server deployment.
+  - **Besor3a Ecosystem**, four-role delivery and e-commerce platform: see project 4 above.
 
 ### Education
 - **Bachelor of Computers and Informatics**, Suez Canal University (2022 – Jul 2026 | Ismailia, Egypt | GPA: 3.4/4.0)

@@ -113,13 +113,13 @@ export default function Work() {
     <section id="work" className="section-border" style={{ padding: "6rem 0" }}>
       <div className="container-main">
         <RevealOnScroll>
-          <SectionHeading label="// projects" title="Selected Work" />
+          <SectionHeading label="// projects" title="Selected Projects" />
         </RevealOnScroll>
 
         <RevealOnScroll delay={0.05}>
           <p className="work-intro">
-            Three I would put in front of anyone, then the rest of the work: a four-role
-            Flutter app, an on-device ML library, and two more Android builds.
+            Three projects I would put in front of anyone, followed by the rest of the work:
+            a four-role delivery platform, an on-device ML library and two more product builds.
           </p>
         </RevealOnScroll>
 
