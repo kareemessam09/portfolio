@@ -1,40 +1,77 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Briefcase, GraduationCap, MapPin, Code, Smartphone, Server, Wrench } from "lucide-react";
-import { experience, education, skills } from "../data";
+import {
+  Award,
+  Briefcase,
+  GraduationCap,
+  MapPin,
+  Code,
+  Smartphone,
+  Server,
+  Wrench,
+  Languages,
+} from "lucide-react";
+import { experience, education, certifications, skills } from "../data";
 import RevealOnScroll from "../components/RevealOnScroll";
 import SectionHeading from "../components/SectionHeading";
 
 const SKILL_GROUPS = [
   {
+    key: "backend",
+    label: "Backend & Data",
+    icon: <Server size={18} />,
+    color: "var(--accent-secondary)",
+    items: skills.backend,
+  },
+  {
     key: "languages",
-    label: "Languages",
+    label: "Programming",
     icon: <Code size={18} />,
     color: "var(--accent)",
     items: skills.languages,
   },
   {
     key: "mobile",
-    label: "Mobile & UI",
+    label: "Mobile & Web",
     icon: <Smartphone size={18} />,
     color: "var(--accent-green)",
     items: skills.mobile,
   },
   {
-    key: "backend",
-    label: "Backend & Infra",
-    icon: <Server size={18} />,
-    color: "var(--accent-secondary)",
-    items: skills.backend,
-  },
-  {
     key: "tools",
-    label: "Tools & Testing",
+    label: "Tools",
     icon: <Wrench size={18} />,
     color: "var(--accent-orange)",
     items: skills.tools,
   },
+  {
+    key: "spoken",
+    label: "Spoken",
+    icon: <Languages size={18} />,
+    color: "var(--text-secondary)",
+    items: skills.spoken,
+  },
 ];
+
+function Bullets({ items }) {
+  return (
+    <ul className="exp-bullets">
+      {items.map((bullet) => (
+        <li key={bullet}>{bullet}</li>
+      ))}
+    </ul>
+  );
+}
+
+function Stack({ items }) {
+  return (
+    <div className="exp-stack">
+      {items.map((item) => (
+        <span key={item} className="tag">{item}</span>
+      ))}
+    </div>
+  );
+}
 
 export default function Experience() {
   const [activeGroup, setActiveGroup] = useState(null);
@@ -53,7 +90,7 @@ export default function Experience() {
             style={{ position: "absolute", top: "6px", bottom: "0", left: "4px" }}
           />
           {experience.map((exp, i) => (
-            <RevealOnScroll key={i} delay={i * 0.1}>
+            <RevealOnScroll key={exp.company + exp.title} delay={i * 0.1}>
               <div style={{ position: "relative", marginBottom: "2.5rem" }}>
                 <div className="timeline-dot" style={{ position: "absolute", left: "-2rem", top: "6px" }} />
                 <div style={{ display: "flex", alignItems: "baseline", gap: "0.75rem", flexWrap: "wrap", marginBottom: "0.5rem" }}>
@@ -61,27 +98,69 @@ export default function Experience() {
                     {exp.title}
                   </h3>
                   <span style={{ fontSize: "0.85rem", color: "var(--accent)", fontWeight: 500 }}>
-                    @ {exp.company}
+                    @{" "}
+                    {exp.link ? (
+                      <a
+                        href={exp.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: "inherit", textDecoration: "none" }}
+                      >
+                        {exp.company}
+                      </a>
+                    ) : (
+                      exp.company
+                    )}
                   </span>
                 </div>
+
                 <div style={{ display: "flex", gap: "1rem", alignItems: "center", marginBottom: "0.75rem", flexWrap: "wrap" }}>
-                  <span style={{ fontFamily: '"JetBrains Mono", monospace', fontSize: "0.72rem", color: "var(--text-muted)", display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
+                  <span className="exp-meta">
                     <Briefcase size={12} />
                     {exp.period}
                   </span>
-                  <span style={{ fontFamily: '"JetBrains Mono", monospace', fontSize: "0.72rem", color: "var(--text-muted)", display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
-                    <MapPin size={12} />
-                    {exp.location}
-                  </span>
+                  {exp.location && (
+                    <span className="exp-meta">
+                      <MapPin size={12} />
+                      {exp.location}
+                    </span>
+                  )}
                 </div>
-                <ul style={{ margin: 0, paddingLeft: "1.1rem", listStyleType: "none" }}>
-                  {exp.bullets.map((b, j) => (
-                    <li key={j} style={{ fontSize: "0.85rem", lineHeight: 1.7, color: "var(--text-secondary)", marginBottom: "0.35rem", position: "relative", paddingLeft: "0.8rem" }}>
-                      <span style={{ position: "absolute", left: 0, top: "0.6em", width: "4px", height: "4px", borderRadius: "50%", background: "var(--text-dimmed)" }} />
-                      {b}
-                    </li>
-                  ))}
-                </ul>
+
+                {exp.stack && <Stack items={exp.stack} />}
+
+                {exp.bullets && <Bullets items={exp.bullets} />}
+
+                {exp.clients && (
+                  <div className="exp-clients">
+                    {exp.clients.map((client) => (
+                      <div key={client.name} className="exp-client">
+                        <div className="exp-client-head">
+                          <h4>{client.name}</h4>
+                          {client.note && <span className="exp-client-note">{client.note}</span>}
+                          {client.period && <span className="exp-client-period">{client.period}</span>}
+                        </div>
+                        {client.stack && <Stack items={client.stack} />}
+                        <Bullets items={client.bullets} />
+                        {client.links && (
+                          <div className="work-links">
+                            {client.links.map((link) => (
+                              <a
+                                key={link.href}
+                                className="work-link"
+                                href={link.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                {link.label}
+                              </a>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
             </RevealOnScroll>
           ))}
@@ -97,8 +176,8 @@ export default function Experience() {
               </h3>
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1rem" }}>
-              {education.map((edu, i) => (
-                <div key={i} className="card" style={{ padding: "1.25rem" }}>
+              {education.map((edu) => (
+                <div key={edu.school} className="card" style={{ padding: "1.25rem" }}>
                   <h4 style={{ fontSize: "0.95rem", fontWeight: 600, color: "var(--text-primary)", margin: "0 0 0.25rem" }}>
                     {edu.school}
                   </h4>
@@ -109,6 +188,34 @@ export default function Experience() {
                     <span>{edu.period}</span>
                     <span>{edu.location}</span>
                   </div>
+                  {edu.notes && (
+                    <ul className="exp-notes">
+                      {edu.notes.map((note) => (
+                        <li key={note}>{note}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </RevealOnScroll>
+
+        {/* Certifications & activities */}
+        <RevealOnScroll delay={0.25}>
+          <div style={{ marginTop: "3rem" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1.25rem" }}>
+              <Award size={18} style={{ color: "var(--accent)" }} />
+              <h3 style={{ fontSize: "1.1rem", fontWeight: 600, color: "var(--text-primary)", margin: 0 }}>
+                Certifications & Activities
+              </h3>
+            </div>
+            <div className="cert-list">
+              {certifications.map((cert) => (
+                <div key={cert.title} className="cert-row">
+                  <span className="cert-mark" aria-hidden="true" />
+                  <span className="cert-title">{cert.title}</span>
+                  <span className="cert-detail">{cert.detail}</span>
                 </div>
               ))}
             </div>
