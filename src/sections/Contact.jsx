@@ -100,7 +100,7 @@ export default function Contact() {
             <a
               href={`mailto:${personalInfo.email}`}
               className="card"
-              style={{ padding: "1rem 1.5rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.6rem", fontSize: "0.85rem", fontWeight: 500, color: "#fff", background: "var(--accent)", borderColor: "var(--accent)" }}
+              style={{ padding: "1rem 1.5rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.6rem", fontSize: "0.85rem", fontWeight: 500, color: "var(--accent-ink)", background: "var(--accent)", borderColor: "var(--accent)" }}
               onMouseEnter={(e) => { e.currentTarget.style.background = "var(--accent-hover)"; }}
               onMouseLeave={(e) => { e.currentTarget.style.background = "var(--accent)"; }}
             >

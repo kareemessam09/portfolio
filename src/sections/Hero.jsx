@@ -5,9 +5,6 @@ import { FiGithub as Github, FiLinkedin as Linkedin } from "react-icons/fi";
 import { IoLogoGooglePlaystore } from "react-icons/io5";
 import { personalInfo } from "../data";
 
-const withBase = (fileName) =>
-  `${import.meta.env.BASE_URL}${fileName.replace(/^\/+/, "")}`;
-
 /* Credible roles first, the Naruto wink rides last */
 const HERO_ROLES = ["Software Engineer", "Android Engineer", "Flutter Builder", "Next Hokage"];
 
@@ -234,7 +231,7 @@ export default function Hero() {
                 padding: "0.7rem 1.5rem",
                 fontSize: "0.85rem",
                 fontWeight: 500,
-                color: "#fff",
+                color: "var(--accent-ink)",
                 background: "var(--accent)",
                 border: "none",
                 borderRadius: "8px",
@@ -333,109 +330,21 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* Right: profile photo + funny mascots */}
+        {/* Right: profile photo */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.85 }}
+          initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.9, delay: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
-          style={{ flex: "0 0 auto", position: "relative" }}
+          transition={{ duration: 0.9, delay: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="hero-photo-wrap"
         >
-          {/* Decorative rings */}
-          <div style={{ position: "absolute", inset: "-8px", borderRadius: "50%", border: "1px solid var(--accent-border)", animation: "spin-slow 20s linear infinite" }} />
-          <div style={{ position: "absolute", inset: "-20px", borderRadius: "50%", border: "1px dashed var(--border)", animation: "spin-slow 30s linear infinite reverse" }} />
-
-          <img
-            src={personalInfo.photo}
-            alt={personalInfo.name}
-            style={{
-              width: "280px",
-              height: "280px",
-              borderRadius: "50%",
-              objectFit: "cover",
-              border: "2px solid var(--accent-border)",
-              display: "block",
-            }}
-          />
-
-          {/* Status dot */}
-          <div
-            style={{
-              position: "absolute",
-              bottom: "20px",
-              right: "20px",
-              width: "16px",
-              height: "16px",
-              borderRadius: "50%",
-              background: "var(--accent-green)",
-              border: "3px solid var(--bg-primary)",
-              boxShadow: "0 0 12px var(--accent-green)",
-            }}
-          />
-
-          {/* Android mascot */}
-          <motion.img
-            src={withBase("icons8-android-logo-480.png")}
-            alt="Android logo"
-            animate={{ y: [0, -12, 0], rotate: [-6, 6, -6] }}
-            transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-            style={{
-              position: "absolute",
-              top: "-35px",
-              right: "-20px",
-              width: "55px",
-              height: "55px",
-              filter: "drop-shadow(0 4px 12px rgba(61, 220, 132, 0.4))",
-            }}
-          />
-
-          {/* Flutter logo */}
-          <motion.img
-            src={withBase("icons8-flutter-384.png")}
-            alt="Flutter logo"
-            animate={{ y: [0, -10, 0], rotate: [4, -4, 4] }}
-            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
-            style={{
-              position: "absolute",
-              bottom: "10px",
-              left: "-35px",
-              width: "48px",
-              height: "48px",
-              filter: "drop-shadow(0 4px 12px rgba(66, 165, 245, 0.4))",
-            }}
-          />
-
-          {/* Spring Boot logo */}
-          <motion.img
-            src={withBase("icons8-spring-boot-480.png")}
-            alt="Spring Boot logo"
-            animate={{ y: [0, -8, 0], rotate: [-3, 3, -3] }}
-            transition={{ duration: 3.8, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
-            style={{
-              position: "absolute",
-              bottom: "-25px",
-              right: "40px",
-              width: "45px",
-              height: "45px",
-              filter: "drop-shadow(0 4px 12px rgba(109, 179, 63, 0.4))",
-            }}
-          />
-
-          {/* Node.js logo */}
-          <motion.img
-            src={withBase("icons8-nodejs-480.png")}
-            alt="Node.js logo"
-            animate={{ y: [0, -10, 0], rotate: [5, -5, 5] }}
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.8 }}
-            style={{
-              position: "absolute",
-              top: "20px",
-              left: "-45px",
-              width: "50px",
-              height: "50px",
-              filter: "drop-shadow(0 4px 12px rgba(104, 160, 99, 0.4))",
-            }}
-          />
+          <div className="hero-photo-frame">
+            <img
+              src={personalInfo.photo}
+              alt={personalInfo.name}
+              className="hero-photo"
+            />
+          </div>
+          <span className="hero-status-dot" aria-hidden="true" />
         </motion.div>
       </motion.div>
 
@@ -455,23 +364,6 @@ export default function Hero() {
         </motion.div>
       </motion.div>
 
-      <style>{`
-        @keyframes spin-slow {
-          from { transform: rotate(0deg); }
-          to { transform: rotate(360deg); }
-        }
-        @media (max-width: 768px) {
-          .hero-photo-wrap {
-            display: flex;
-            justify-content: center;
-            width: 100%;
-          }
-          .hero-photo-wrap img:first-of-type {
-            width: 200px !important;
-            height: 200px !important;
-          }
-        }
-      `}</style>
     </section>
   );
 }
