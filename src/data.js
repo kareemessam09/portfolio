@@ -1,7 +1,7 @@
 /*
  * data.js — Central data store for the portfolio.
  * All content lives here so it's trivial to update.
- * Populated from Kareem Essam's CV.
+ * Populated from Kareem Essam's CV (December 2026).
  */
 
 const withBase = (fileName) =>
@@ -13,9 +13,9 @@ export const personalInfo = {
   location: "Cairo, Egypt",
   headline: "Software Engineer",
   photo: withBase("mee.jpg"),
-  roles: ["Mobile Developer", "Full-Stack Builder", "Next Hokage"],
+  roles: ["Software Engineer", "Mobile Developer", "Full-Stack Builder", "Next Hokage"],
   summary:
-    "A true shinobi adapts to any battlefield. I use Shadow Clone logic to ensure my systems are fighting on every user interface at once. While the world sees the flashy techniques of the frontend, I’m anchored in the Hidden Backend Village, sealing chaotic data into elegant, high-performance architectures. I don't just build applications; I architect entire digital nations with the precision of a Sealing Jutsu master.",
+    "Android engineer who builds the whole product, not just the screen: from the client app through the API and the data behind it. Two client apps live on Google Play and the App Store, with production features shipping at Pixalab AI today.",
   closingQuote:
     "I debug for fun, ship on optimism, and call it character development.",
   resumeLink: withBase("KareemEssamCv.pdf"),
@@ -23,7 +23,9 @@ export const personalInfo = {
   phone: "+20 1554158037",
   github: "https://github.com/kareemessam09",
   linkedin: "https://linkedin.com/in/kareemessam09",
+  medium: "https://medium.com/@kareemessam.me",
   website: "https://kareemessam.dev",
+  yaretny: "https://yaretny.me",
 };
 
 export const navLinks = [
@@ -35,27 +37,74 @@ export const navLinks = [
 
 export const experience = [
   {
-    role: "Android Intern",
-    title: "Android Intern", // rendered by Experience.jsx (uses exp.title)
+    title: "Software Engineer",
     company: "Pixalab AI",
     location: "Remote",
     period: "Jul 2026 – Present",
-    type: "work",
-    icon: "Cpu",
+    stack: ["Kotlin", "Jetpack Compose", "NestJS", "Node.js", "AWS"],
     bullets: [
-      "Contributed Android UI features in Jetpack Compose, translating Figma designs into responsive, production-ready screens across the app's main user flows.",
-      "Implemented MVVM business logic with REST APIs (Retrofit) and reactive state (Flow/Coroutines); collaborated in Agile using Git, code reviews, and unit tests.",
+      "Built Android features in Jetpack Compose across the app's main user flows, turning Figma designs into production-ready screens.",
+      "Worked on the backend in NestJS and Node.js, and deployed and operated backends on cloud infrastructure, including AWS.",
+      "Implemented MVVM business logic against REST APIs with Retrofit and reactive state with Flow and Coroutines; worked in Agile with Git, code reviews, and unit tests.",
     ],
   },
   {
-    company: "Freelance",
-    title: "Mobile Developer",
-    period: "Jan 2025 – Present",
-    location: "Remote",
+    title: "Founder and Developer",
+    company: "Yaretny.me",
+    link: "https://yaretny.me",
+    period: "Present",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind", "Spring Boot", "PostgreSQL"],
     bullets: [
-      "Besor3a Ecosystem (Flutter, Node.js) — published on Google Play Store.",
-      "Engineered a multi-role e-commerce platform for Al-Salhia Al-Jadida, featuring dedicated interfaces for Clients, Sellers, and Drivers with integrated real-time logistics and order tracking.",
-      "Managed the full production deployment on Google Play, ensuring compliance with security and data privacy standards.",
+      "Designed and built the platform end to end: an Arabic site where contributors publish a mistake or a decision and what they wish they had done instead, across tracks such as code and learning, freelance and business, design and product and work and career, with publishing by name, masked or anonymous after a review step.",
+      "Built the backend and the web app, and run it on own server infrastructure with self-hosted analytics.",
+    ],
+  },
+  {
+    title: "Mobile Developer",
+    company: "Freelance",
+    location: "Remote",
+    period: "Jan 2025 – Present",
+    clients: [
+      {
+        name: "Bolbol",
+        note: "Multi-branch salon management platform",
+        period: "Present",
+        stack: ["Next.js", "TypeScript", "PostgreSQL backend"],
+        bullets: [
+          "Serves 11 branches with role-based access for super admin, branch manager, cashier, technician and partner.",
+          "A cashier app and a client mobile app on the same backend.",
+          "Per-staff salary and commission terms feeding payroll.",
+          "Financial reporting by day, week, month and custom date range, with profit calculated from revenue minus staff cost and expenses.",
+          "A service and package catalog with promotions.",
+        ],
+      },
+      {
+        name: "Rahim",
+        note: "Home-nursing app: request a nurse to come to your home",
+        period: "Present",
+        stack: ["Kotlin", "Node.js"],
+        bullets: [
+          "Built the order logic in the Kotlin app and the Node.js backend, and ran the server deployment.",
+        ],
+      },
+      {
+        name: "Besor3a Ecosystem",
+        note: "Four-role delivery and e-commerce app for Al-Salhia Al-Jadida",
+        period: "Present",
+        stack: ["Flutter", "Node.js"],
+        links: [
+          {
+            label: "Google Play",
+            href: "https://play.google.com/store/apps/details?id=com.kareem09.besor3a",
+          },
+        ],
+        bullets: [
+          "Built a single Flutter app with four roles (Client, Seller, Driver, Admin), role-based routing, and authentication against a shared Node.js REST backend.",
+          "Built real-time logistics flows: live order tracking, driver dispatch, and push notifications, syncing order state across all four roles.",
+          "Implemented product catalog browsing, seller media uploads, cart, and checkout flows with offline-tolerant caching for low-bandwidth networks.",
+          "Managed the Google Play release: app signing, store listing compliance and staged rollout.",
+        ],
+      },
     ],
   },
 ];
@@ -63,10 +112,14 @@ export const experience = [
 export const education = [
   {
     school: "Suez Canal University",
-    degree: "Bachelor of Computer Science",
-    gpa: "3.3",
-    period: "2022 – Expected 2026",
+    degree: "Bachelor of Computers and Informatics",
+    gpa: "3.4/4.0",
+    period: "2022 – Jul 2026",
     location: "Ismailia, Egypt",
+    notes: [
+      "Coursework: data structures and algorithms, operating systems, databases, computer networks, software engineering.",
+      "Deloitte Innovation Hub (DIH) mentorship program.",
+    ],
   },
   {
     school: "Ismailia STEM School",
@@ -77,76 +130,138 @@ export const education = [
   },
 ];
 
-export const projects = [
+export const certifications = [
   {
-    title: "Besor3a",
-    description:
-      "Multi-role e-commerce platform with dedicated interfaces for Clients, Sellers, and Drivers. Integrated real-time logistics and order tracking. Live on Google Play Store.",
-    tags: ["Flutter", "Node.js", "Firebase", "Google Play"],
-    github: "https://github.com/kareemessam09",
-    playStore: "https://play.google.com/store/apps/details?id=com.kareem09.besor3a",
-    year: "2025",
-    featured: true,
-    category: "fullstack",
-    hasLogo: true,
+    title: "Digital Egypt Pioneers Initiative (DEPI)",
+    detail: "Program",
   },
   {
+    title: "GreenHack Hackathon",
+    detail: "Finalist",
+  },
+  {
+    title: "Google Developer Student Clubs",
+    detail: "Instructor, 2024: Mobile Development Fundamentals",
+  },
+];
+
+/*
+ * Projects are ordered the way the CV orders them: the first three are the
+ * featured set, the rest sit under "also built".
+ */
+export const projects = [
+  {
     title: "GitMatch",
-    description:
-      "Full-stack developer networking platform with a Tinder-style swiping interface. KMP shared business logic across Android & iOS, backed by a Java Spring Boot REST API with JWT auth.",
-    tags: ["KMP", "Spring Boot", "PostgreSQL", "Docker", "Compose Multiplatform"],
-    github: "https://github.com/kareemessam09/GitMatch",
     year: "2026",
+    category: "KMP · Backend",
     featured: true,
-    category: "fullstack",
+    summary:
+      "A developer networking app built on one shared business-logic layer, with a secured REST backend behind it.",
+    details: [
+      "Architected the app around a shared Kotlin Multiplatform business logic layer used by the Android and iOS clients.",
+      "Built the REST backend in Spring Boot with Spring Security and JWT authentication on PostgreSQL.",
+    ],
+    tags: ["Kotlin Multiplatform", "Compose Multiplatform", "Spring Boot", "PostgreSQL", "Docker"],
+    links: [
+      { label: "GitHub", href: "https://github.com/kareemessam09/GitMatch" },
+    ],
   },
   {
     title: "GeoQuest",
-    description:
-      "Interactive location-based treasure hunt app using the Geofencing API for real-time proximity events. Clean Architecture with Hilt DI and reactive Compose UI with interactive maps.",
-    tags: ["Kotlin", "Jetpack Compose", "Hilt", "OSMdroid", "Geofencing"],
-    github: "https://github.com/kareemessam09/GeoQuest",
     year: "2026",
+    category: "Android",
     featured: true,
-    category: "mobile",
+    summary:
+      "A location-based treasure hunt where the map itself triggers what happens next.",
+    details: [
+      "Built an interactive location-based treasure hunt app that uses the Geofencing API to trigger proximity-based events, on OpenStreetMap tiles with no API keys.",
+      "Structured the codebase with Hilt dependency injection and Clean Architecture.",
+    ],
+    tags: ["Kotlin", "Jetpack Compose", "Hilt", "OSMdroid SDK", "Geofencing API"],
+    links: [
+      { label: "GitHub", href: "https://github.com/kareemessam09/GeoQuest" },
+    ],
   },
   {
-    title: "Financial NER Library",
-    description:
-      "AI-powered Named Entity Recognition library achieving 90.5% accuracy in extracting financial entities from English and Arabic banking messages. Hybrid BERT + rule-based architecture.",
-    tags: ["Kotlin", "ONNX Runtime", "BERT", "NLP"],
-    github: "https://github.com/kareemessam09/BankMessagesTokenizer",
-    year: "2025",
+    title: "Openship",
+    year: "2026",
+    category: "KMP · Dev tooling",
     featured: true,
-    category: "ai",
+    summary:
+      "An unofficial Kotlin Multiplatform client for the Openship deployment platform: logs, server monitoring, redeploy and rollback.",
+    details: [
+      "Built an unofficial Kotlin Multiplatform client for the Openship deployment platform: SSE logs and server monitoring.",
+      "Wired redeploy and rollback through an MCP client with runtime tool discovery, and shipped v0.2.0 through a CI pipeline.",
+    ],
+    tags: ["Kotlin Multiplatform", "Compose Multiplatform", "Ktor", "Koin"],
+    links: [
+      { label: "GitHub", href: "https://github.com/kareemessam09/Openship-App" },
+    ],
   },
-
+  {
+    title: "Besor3a Ecosystem",
+    year: "2025",
+    category: "Flutter · Node.js",
+    featured: false,
+    summary:
+      "One Flutter app for clients, sellers, drivers and admins, with real-time order tracking on a shared Node.js backend. Live on Google Play and the App Store, 52+ active users.",
+    tags: ["Flutter", "Node.js", "Firebase", "Google Play", "App Store"],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.kareem09.besor3a",
+      },
+    ],
+  },
+  {
+    title: "BankMessagesTokenizer",
+    year: "2025",
+    category: "Kotlin · On-device ML",
+    featured: false,
+    summary:
+      "A Kotlin library that pulls bank, card, amount, date, merchant and transaction-type entities out of Arabic and English banking messages, with a BERT model through ONNX Runtime and rule-based post-processing. Measured at 90.5% extraction accuracy.",
+    tags: ["Kotlin", "ONNX Runtime", "BERT"],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/kareemessam09/BankMessagesTokenizer",
+      },
+    ],
+  },
   {
     title: "Gymify",
-    description:
-      "Modern fitness app delivering personalized workout plans with AI-powered recommendations. MVVM with repository pattern, reactive Flow state, and offline-first caching.",
-    tags: ["Kotlin", "Jetpack Compose", "Room", "MVVM", "OpenAI API"],
-    github: "https://github.com/kareemessam09/Gymify",
     year: "2025",
+    category: "Android",
     featured: false,
-    category: "mobile",
+    summary:
+      "A fitness app delivering personalized workout plans with AI recommendations, MVVM with repository pattern, reactive Flow state, and offline-first caching.",
+    tags: ["Kotlin", "Jetpack Compose", "Room", "MVVM", "OpenAI API"],
+    links: [
+      { label: "GitHub", href: "https://github.com/kareemessam09/Gymify" },
+    ],
   },
   {
     title: "Conan",
-    description:
-      "Digital wellness Android app for productivity through intelligent content monitoring. Achieved 96% detection accuracy using Accessibility framework for real-time analysis.",
-    tags: ["Kotlin", "Jetpack Compose", "WorkManager", "DataStore"],
-    github: "https://github.com/kareemessam09/Conan",
     year: "2025",
+    category: "Android",
     featured: false,
-    category: "mobile",
+    summary:
+      "A digital wellness app for productivity through content monitoring, at 96% detection accuracy using the Accessibility framework for real-time analysis.",
+    tags: ["Kotlin", "Jetpack Compose", "WorkManager", "DataStore"],
+    links: [
+      { label: "GitHub", href: "https://github.com/kareemessam09/Conan" },
+    ],
   },
 ];
 
 export const skills = {
-  languages: ["Kotlin", "Java", "Python", "Dart", "SQL", "JavaScript"],
+  backend: ["NestJS", "Node.js", "PostgreSQL", "Spring Boot", "REST APIs", "JWT", "Docker"],
+  languages: ["TypeScript", "JavaScript", "SQL", "Kotlin", "Java", "Dart", "Python"],
   mobile: [
     "Jetpack Compose",
+    "Kotlin Multiplatform (KMP)",
+    "Compose Multiplatform",
+    "Flutter",
     "Android SDK",
     "MVVM",
     "MVI",
@@ -155,12 +270,14 @@ export const skills = {
     "Flow",
     "Room",
     "Retrofit",
-    "Paging3",
     "WorkManager",
     "DataStore",
+    "Next.js",
+    "React",
+    "Tailwind",
   ],
-  backend: ["Spring Boot", "Node.js", "PostgreSQL", "Docker", "REST API"],
-  tools: ["Git/GitHub", "Android Studio", "Gradle", "Firebase", "KMP", "ONNX Runtime", "JUnit", "Espresso"],
+  tools: ["Git/GitHub", "Gradle", "Android Studio", "Firebase", "ONNX Runtime", "JUnit"],
+  spoken: ["Arabic (Native)", "English (B2+)"],
 };
 
 export const blogs = [
@@ -177,7 +294,7 @@ export const blogs = [
     date: "Jan 2026",
     summary:
       "Exploring the genius behind the Zygote process and why Android doesn't just 'open' your app, but clones it for maximum efficiency.",
-    medium_link: "https://medium.com/@kareemessam.me/from-icon-click-to-oncreate-the-zygote-process-app-startup-part-2-b6058079543e",
+    medium_link: "https://medium.com/@kareemessam.me/from-icon-click-to-oncreate-the-zygote-process-app-startup-part-2-bbc3e2c96a31",
     readTime: "9 min read",
   },
   {
@@ -193,7 +310,7 @@ export const blogs = [
     date: "Jun 2025",
     summary:
       "An engineering perspective on memory management, manual allocation, and the clever algorithms designed to prevent nasty leaks.",
-    medium_link: "https://medium.com/@kareemessam.me/why-c-makes-you-take-out-the-garbage-yourself-4903337a6b4a",
+    medium_link: "https://medium.com/@kareemessam.me/why-c-makes-you-take-out-the-garbage-yourself-7df19030bbe5",
     readTime: "6 min read",
   },
 ];

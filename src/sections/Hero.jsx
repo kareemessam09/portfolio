@@ -9,12 +9,12 @@ const withBase = (fileName) =>
   `${import.meta.env.BASE_URL}${fileName.replace(/^\/+/, "")}`;
 
 /* Credible roles first, the Naruto wink rides last */
-const HERO_ROLES = ["Android Engineer", "Mobile Developer", "Flutter Builder", "Next Hokage"];
+const HERO_ROLES = ["Software Engineer", "Android Engineer", "Flutter Builder", "Next Hokage"];
 
 const HERO_STATS = [
-  { icon: IoLogoGooglePlaystore, text: "1 app live on Play Store" },
+  { icon: IoLogoGooglePlaystore, text: "2 apps live on Play Store & App Store" },
   { icon: Layers, text: "Full-stack, end-to-end" },
-  { icon: Briefcase, text: "Android Intern @ Pixalab" },
+  { icon: Briefcase, text: "Software Engineer @ Pixalab AI" },
 ];
 
 /* Typing effect for role cycling */
@@ -214,10 +214,11 @@ export default function Hero() {
               marginBottom: "2rem",
             }}
           >
-            I take products from idea to Play Store — native Android with Jetpack Compose,
-            cross-platform with Flutter, and the Node.js backends behind them. Currently
-            building Android at Pixalab AI; already shipped a live multi-role delivery
-            marketplace serving Al-Salhia Al-Jadida.
+            I build the whole product, not just the screen: Kotlin and Jetpack Compose on
+            Android, Flutter and Kotlin Multiplatform when one app has to reach both stores,
+            and the NestJS, Node.js and Spring Boot services behind them. Two client apps of
+            mine are live on Google Play and the App Store, and I ship production features at
+            Pixalab AI today.
           </motion.p>
 
           <motion.div
